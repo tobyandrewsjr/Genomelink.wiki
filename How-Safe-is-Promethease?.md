@@ -1,0 +1,5 @@
+### Is Promethease Safe? Learn About How They Protect Your DNA Data!
+
+Genetic DNA testing is a growing trend as more and more people are curious about what they can learn from their DNA data. There are dozens of testing companies that offer DNA testing services with test results ranging from health reports, disease risk, family history, and personalized lifestyle and wellness recommendations. So much can be learned from genetic information, but is uploading this personal data safe? How do genetic testing companies protect this data? In this blog post, we, at Genomelink, will answer these questions and more about one of these companies, Promethease. 
+
+For More Information, visit the link - [https://blog.genomelink.io/posts/how-safe-is-promethease-verdict-very-safe](https://blog.genomelink.io/posts/how-safe-is-promethease-verdict-very-safe)
